@@ -1,0 +1,1006 @@
+/* base page background*/
+body {
+    margin: 0;
+    background-color: #fddeac;
+    font-family: 'Bauer Bodoni', Georgia, serif;
+}
+
+@font-face {
+  font-family: 'Bauer Bodoni';
+  src: url('./fonts/BauerBodoni-Regular.woff2') format('woff2'),
+       url('./fonts/BauerBodoni-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.background-image {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: 97%;
+    height: 80%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.home-page .background-image {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+#wrapper {
+    position: relative;
+    z-index: 1;
+}
+
+/* logo */
+.home-logo {
+    padding: 20px 24px;
+}
+
+.home-logo img {
+    height: 75px;
+    display: block;
+}
+
+/* yellow header */
+header {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: auto;
+    width: 90px;
+    height: 100vh;
+    box-sizing: border-box;
+    z-index: 10;
+    background-color: #eac00a;
+    padding: 24px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.home-page header {
+    display: none;
+}
+
+.logo img {
+    height: 75px;
+    display: block;
+}
+
+.header-nav {
+    display: flex;
+    gap: 16px;
+    padding: 0;
+}
+
+.header-nav a {
+    padding: 6px 14px;
+    font-size: 1em;
+    color: #ffffff;
+    background-color: #ffffff59;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/*heading*/
+.hero-title h1 {
+    font-size: 3.3em;
+    margin: 16px 0 36px 0;
+    color: #fbe7c2;
+    text-align: center;
+    font-style: italic;
+}
+ 
+/* menu page options */
+.menu-section {
+    text-align: center;
+    padding: 10px 20px 50px;
+}
+
+.menu-section h2 {
+    display: inline-block;
+    font-size: 1.5em;
+    margin: 50px;
+    color: #ffffff;
+    background-color: #ffffff59;
+    padding: 12px 24px;
+    margin-top: 150px;
+}
+
+.menu-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 650px;
+}
+
+.menu-nav a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    width: 165px;
+    height: 165px;
+    padding: 24px;
+    font-size: 1.8em;
+    color: #ffffff;
+    background-color: #00000091;
+    background-image: none;
+    border-radius: 50%;
+    box-sizing: border-box;
+    transition: transform 0.2s ease;
+    margin-top: 70px;
+}
+
+
+.menu-nav a:hover {
+    transform: scale(1.04);
+}
+
+/* quiz pages */
+.quiz-container {
+    display: flex;
+    justify-content: center;
+    padding: 10px 20px 50px;
+}
+
+.quiz-page .background-image {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.quiz-page {
+    background-color: #fddeac;
+}
+
+.quiz-page .menu-nav {
+    gap: 40px;
+}
+
+.quiz-page .menu-nav a {
+    width: 240px;
+    height: 180px;
+    font-size: 1.3em;
+    margin-top: -10px;
+    border-radius: 0;
+    color: #ffffff;
+    background-color: #ffffff59;
+}
+
+.quiz-prompt h2 {
+    font-size: 1.6em;
+    margin: 0 0 20px 0;
+    color: #ffffff;
+    text-align: center;
+    background-color: #ffffff59;
+    padding: 16px;
+}
+
+.quiz-options {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 60px;
+    margin: 40px 0 0 80px;
+    flex-wrap: wrap;
+}
+
+.quiz-options h3 {
+    color: #fbe7c2;
+    text-decoration: none;
+    font-size: 1.4em;
+    text-align: center;
+}
+
+.option-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 220px;
+    height: 220px;
+    padding: 12px;
+    margin-top: 90px;
+    text-decoration: none;
+    border-radius: 0;
+    background-color: #eac00a;
+    box-sizing: border-box;
+    transition: transform 0.2s ease;
+    box-shadow: 6px 6px 0px #000000;
+    border-radius: 4px;
+}
+
+
+.option-box:hover {
+    transform: scale(1.04);
+}
+
+.option-box img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* star background */
+.star-bg {
+    background-image: url('assets/star.png');
+    background-repeat: no-repeat;
+    background-position: -50px 40px;
+    background-size: 320px 320px;
+}
+
+.star-bg2 {
+    background-position: 220px 40px;
+}
+
+/* next button */
+.next-link {
+    position: fixed;
+    top: 43%;
+    left: 40%;
+    z-index: 20;
+    width: 140px;
+    height: 70px;
+    color: transparent;
+    background-image: url('assets/arrow.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+/* finish button */
+.finish-link {
+    position: fixed;
+    top: 43%;
+    left: 35%;
+    z-index: 10;
+    align-items: center;
+    width: 200px;
+    height: 100px;
+    color: transparent;
+    background-image: url('assets/finish.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+
+/* ads */
+.ad-box {
+    position: fixed;
+    right: 12px;
+    width: 260px;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    z-index: 15;
+}
+
+.ad-slot-1 {
+    bottom: 30px;
+    right: -20px;
+    background-image: url('assets/ad1.png');
+}
+
+.ad-slot-2 {
+    bottom: 255px;
+    right: -20px;
+    background-image: url('assets/ad2.png');
+}
+
+.ad-slot-3 {
+    bottom: 480px;
+    right: -20px;
+    background-image: url('assets/ad3.png');
+}
+
+.ad-slot-4 {
+    bottom: 450px;
+    right: 400px;
+    background-image: url('assets/ad4.png');
+}
+
+.ad-slot-5 {
+    bottom: 40px;
+    right: 300px; 
+    background-image: url('assets/ad5.png');
+}
+
+.ad-slot-6 {
+    bottom: 100px;
+    right: 500px;
+    transform: rotate(-6deg);
+    background-image: url('assets/ad6.png');
+}
+
+.ad-slot-7 {
+    bottom: 350px;
+    right: 660px;
+    background-image: url('assets/ad7.png');
+}
+
+.ad-slot-8 {
+    bottom: 100px;
+    right: 900px;
+    width: 300px;
+    height: 250px;
+    background-image: url('assets/ad8.png');
+}
+
+.ad-slot-9 {
+    bottom: 800px;
+    right: 600px;
+    height: 300px;
+    transform: rotate(6deg);
+    background-image: url('assets/ad9.png');
+}
+
+.ad-slot-10 {
+    bottom: 30px;
+    right: -20px;
+    background-image: url('assets/ad10.png');
+}
+
+.ad-slot-11 {
+    bottom: 255px;
+    right: -20px;
+    background-image: url('assets/ad11.png');
+}
+
+.ad-slot-12 {
+    bottom: 255px;
+    right: -20px;
+    background-image: url('assets/ad12.png');
+}
+
+.ad-slot-13 {
+    bottom: 30px;
+    right: -20px;
+    background-image: url('assets/ad13.png');
+}
+
+.ad-slot-14 {
+    bottom: 480px;
+    right: -20px;
+    background-image: url('assets/ad14.png');
+}
+
+.ad-slot-15 {
+    bottom: 480px;
+    right: -20px;
+    background-image: url('assets/ad15.png');
+}
+
+.ad-slot-16 {
+    bottom: 30px;
+    right: -20px;
+    background-image: url('assets/ad16.png');
+}
+
+.ad-slot-17 {
+    bottom: 255px;
+    right: -20px;
+    background-image: url('assets/ad17.png');
+}
+
+.ad-slot-18 {
+    bottom: 480px;
+    right: -20px;
+    background-image: url('assets/ad18.png');
+}
+
+.ad-slot-19 {
+    bottom: 450px;
+    right: 400px;
+    background-image: url('assets/ad19.png');
+}
+
+.ad-slot-20 {
+    bottom: 255px;
+    right: -20px;
+    background-image: url('assets/ad20.png');
+}
+
+.ad-slot-21 {
+    bottom: 30px;
+    right: -20px;
+    background-image: url('assets/ad21.png');
+}
+
+.ad-slot-22 {
+    bottom: 40px;
+    right: 300px; 
+    background-image: url('assets/ad22.png');
+} 
+
+.ad-slot-23 {
+    bottom: 350px;
+    right: 660px;
+    background-image: url('assets/ad23.png');
+}
+
+.ad-slot-25 {
+    bottom: 480px;
+    right: -20px;
+    background-image: url('assets/ad25.png');
+}
+
+.ad-slot-26 {
+    bottom: 40px;
+    right: 300px; 
+    background-image: url('assets/ad26.png');
+}
+
+.ad-slot-27 {
+    bottom: 350px;
+    right: 660px;
+    background-image: url('assets/ad27.png');
+}
+
+.ad-slot-28 {
+    bottom: 30px;
+    right: -20px;
+    background-image: url('assets/ad28.png');
+}
+
+.ad-slot-29 {
+    bottom: 450px;
+    right: 400px;
+    background-image: url('assets/ad29.png');
+}
+
+.ad-slot-30 {
+    bottom: 255px;
+    right: -20px;
+    background-image: url('assets/ad30.png');
+}
+
+.ad-slot-31 {
+    bottom: 100px;
+    right: 500px;
+    transform: rotate(-6deg);
+    background-image: url('assets/ad31.png');
+}
+
+.ad-slot-32 {
+    bottom: 30px;
+    right: -20px;
+    background-image: url('assets/ad32.png');
+}
+
+.ad-slot-33 {
+    bottom: 40px;
+    right: 300px; 
+    background-image: url('assets/ad33.png');
+}
+
+.ad-slot-34 {
+    bottom: 350px;
+    right: 660px;
+    background-image: url('assets/ad34.png');
+}
+
+.ad-slot-35 {
+    bottom: 100px;
+    right: 900px;
+    width: 300px;
+    height: 250px;
+    background-image: url('assets/ad35.png');
+} 
+
+.ad-slot-36 {
+    bottom: 480px;
+    right: -20px;
+    background-image: url('assets/ad36.png');
+} 
+
+/* additional 3 */
+
+.ad-slot-37 {
+    top: 35px;
+    left: 650px;
+    width: 330px;
+    height: 330px;
+    background-image: url('assets/ad37.png');
+}  
+
+.ad-slot-38 {
+    bottom: 500px;
+    left: 400px;
+    transform: rotate(4deg);
+    width: 200px;
+    height: 200px;
+    background-image: url('assets/ad38.png');
+}
+
+.ad-slot-39 {
+    bottom: 60px;
+    left: 400px;
+    width: 300px;
+    height: 300px;
+    transform: rotate(-4deg);
+    background-image: url('assets/ad39.png');
+}
+
+/* additional other 3 */
+
+.ad-slot-40 {
+    top: 35px;
+    left: 650px;
+    width: 330px;
+    height: 330px;
+    background-image: url('assets/ad40.png');
+}  
+
+.ad-slot-41 {
+    bottom: 500px;
+    left: 400px;
+    transform: rotate(4deg);
+    width: 200px;
+    height: 200px;
+    background-image: url('assets/ad41.png');
+}
+
+.ad-slot-42 {
+    bottom: 60px;
+    left: 400px;
+    width: 300px;
+    height: 300px;
+    transform: rotate(-4deg);
+    background-image: url('assets/ad42.png');
+}
+
+/* redos */
+
+.ad-slot-43 {
+    bottom: 450px;
+    right: 400px;
+    background-image: url('assets/ad43.png');
+}
+
+.ad-slot-44 {
+    bottom: 100px;
+    right: 500px;
+    transform: rotate(-6deg);
+    background-image: url('assets/ad44.png');
+}
+
+.ad-slot-45 {
+    bottom: 800px;
+    right: 600px;
+    height: 300px;
+    transform: rotate(6deg);
+    background-image: url('assets/ad45.png');
+}
+
+.ad-slot-46 {
+    bottom: 255px;
+    right: -20px;
+    background-image: url('assets/ad46.png');
+}
+
+/* index ads */
+
+.ad-slot-47 {
+    top: 120px;
+    left: 80px;
+    width: 280px;
+    height: 180px;
+    transform: rotate(-12deg);
+    background-image: url('assets/ad12.png');
+}
+
+.ad-slot-48 {
+    top: 420px;
+    right: 150px;
+    width: 220px;
+    height: 340px;
+    transform: rotate(8deg);
+    background-image: url('assets/ad3.png');
+}
+
+.ad-slot-49 {
+    bottom: 30px;
+    left: 220px;
+    width: 310px;
+    height: 150px;
+    transform: rotate(-3deg);
+    background-image: url('assets/ad27.png');
+}
+
+.ad-slot-50 {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(4deg);
+    width: 360px;
+    height: 260px;
+    background-image: url('assets/ad1.png');
+}
+
+.ad-slot-51 {
+    top: 80px;
+    right: 40px;
+    width: 190px;
+    height: 290px;
+    transform: rotate(-15deg);
+    background-image: url('assets/ad19.png');
+}
+
+.ad-slot-52 {
+    bottom: 380px;
+    left: -15px;
+    width: 250px;
+    height: 200px;
+    transform: rotate(11deg);
+    background-image: url('assets/ad38.png');
+}
+
+.ad-slot-53 {
+    top: 290px;
+    left: 320px;
+    width: 180px;
+    height: 180px;
+    transform: rotate(-8deg);
+    background-image: url('assets/ad8.png');
+}
+
+.ad-slot-54 {
+    bottom: 600px;
+    right: 310px;
+    width: 400px;
+    height: 120px;
+    transform: rotate(2deg);
+    background-image: url('assets/ad15.png');
+}
+
+.ad-slot-55 {
+    top: -90px;
+    left: 45%;
+    width: 210px;
+    height: 270px;
+    transform: rotate(-5deg);
+    background-image: url('assets/ad33.png');
+}
+
+.ad-slot-56 {
+    bottom: 180px;
+    right: 280px;
+    width: 290px;
+    height: 210px;
+    transform: rotate(14deg);
+    background-image: url('assets/ad22.png');
+}
+
+.ad-slot-57 {
+    top: 650px;
+    left: 110px;
+    width: 230px;
+    height: 310px;
+    transform: rotate(-9deg);
+    background-image: url('assets/ad5.png');
+}
+
+.ad-slot-58 {
+    top: 210px;
+    left: 25px;
+    width: 240px;
+    height: 160px;
+    transform: rotate(7deg);
+    background-image: url('assets/ad41.png');
+}
+
+.ad-slot-59 {
+    top: 520px;
+    left: 48%;
+    width: 320px;
+    height: 140px;
+    transform: rotate(-11deg);
+    background-image: url('assets/ad9.png');
+}
+
+.ad-slot-60 {
+    bottom: 85px;
+    right: 65px;
+    width: 200px;
+    height: 260px;
+    transform: rotate(5deg);
+    background-image: url('assets/ad24.png');
+}
+
+.ad-slot-61 {
+    top: 35px;
+    left: 18%;
+    width: 270px;
+    height: 130px;
+    transform: rotate(-14deg);
+    background-image: url('assets/ad17.png');
+}
+
+.ad-slot-62 {
+    top: 340px;
+    right: 15px;
+    width: 175px;
+    height: 310px;
+    transform: rotate(9deg);
+    background-image: url('assets/ad31.png');
+}
+
+.ad-slot-63 {
+    bottom: 490px;
+    left: 140px;
+    width: 350px;
+    height: 190px;
+    transform: rotate(-4deg);
+    background-image: url('assets/ad4.png');
+}
+
+.ad-slot-64 {
+    top: 175px;
+    right: 260px;
+    width: 195px;
+    height: 195px;
+    transform: rotate(16deg);
+    background-image: url('assets/ad29.png');
+}
+
+.ad-slot-65 {
+    bottom: 15px;
+    left: 55%;
+    width: 285px;
+    height: 175px;
+    transform: rotate(-7deg);
+    background-image: url('assets/ad11.png');
+}
+
+.ad-slot-66 {
+    top: 610px;
+    right: 190px;
+    width: 230px;
+    height: 290px;
+    transform: rotate(12deg);
+    background-image: url('assets/ad36.png');
+}
+
+.ad-slot-67 {
+    bottom: 310px;
+    right: 45px;
+    width: 380px;
+    height: 115px;
+    transform: rotate(-2deg);
+    background-image: url('assets/ad20.png');
+}
+
+.ad-slot-68 {
+    top: 200px;
+    left: 62%;
+    width: 185px;
+    height: 245px;
+    transform: rotate(-13deg);
+    background-image: url('assets/ad7.png');
+}
+
+.ad-slot-69 {
+    bottom: 720px;
+    left: 60px;
+    width: 260px;
+    height: 210px;
+    transform: rotate(10deg);
+    background-image: url('assets/ad45.png');
+}
+
+.ad-slot-70 {
+    top: 470px;
+    left: 90px;
+    width: 215px;
+    height: 165px;
+    transform: rotate(-6deg);
+    background-image: url('assets/ad14.png');
+}
+
+.ad-slot-71 {
+    bottom: 210px;
+    left: 38%;
+    width: 300px;
+    height: 155px;
+    transform: rotate(8deg);
+    background-image: url('assets/ad26.png');
+}
+
+.ad-slot-72 {
+    top: 760px;
+    right: 110px;
+    width: 245px;
+    height: 280px;
+    transform: rotate(-10deg);
+    background-image: url('assets/ad2.png');
+}
+
+.ad-slot-73 {
+    bottom: 100px;
+    right: 500px;
+    transform: rotate(-6deg);
+    background-image: url('assets/ad73.png');
+}
+
+
+/* mobile style */
+@media screen and (max-width: 720px) {
+
+    /* title */
+    .hero-title h1 {
+        font-size: 1.6em;
+        margin: 10px 15px 20px;
+    }
+
+    .quiz-main-content .hero-title h1 {
+        font-size: 1.2em;
+        margin: 10px 15px 20px;
+    }
+    
+    /* yellow header */
+    header {
+    width: 60px;
+    padding: 24px 6px;
+    }
+
+    /* quiz buttons */
+    .menu-nav {
+    gap: 150px;
+    margin-top: 120px;  
+    }
+
+    .menu-nav a {
+        margin-top: 20px;
+        width: 120px;
+        height: 120px;
+        font-size: 1.3em;
+    }
+
+    /* quiz container */
+    .quiz-options {
+        margin-left: 0;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .quiz-page .menu-nav a {
+        width: 160px;
+        height: 120px;
+        font-size: 1.1em;
+        margin-top: 0;
+    }
+
+    .option-box {
+        width: 160px;
+        height: 160px;
+        margin-top: 20px;
+    }
+
+    /* next and finish buttons */
+    .next-link,
+    .finish-link {
+        position: relative;
+        top: auto;
+        left: auto;
+        display: block;
+        margin: 30px auto 10px;
+        transform: none;
+    }
+
+    .next-link {
+        width: 110px;
+        height: 55px;
+    }
+
+    .finish-link {
+        width: 160px;
+        height: 80px;
+    }
+
+    /* star background img */
+    .star-bg {
+    background-repeat: no-repeat;
+    background-position: 100px -10px;
+    background-size: 230px 230px;
+    }
+
+    .star-bg2 {
+    background-repeat: no-repeat;
+    background-position: 375px -10px;
+    background-size: 230px 230px;
+    }
+
+    /* ads */
+    .ad-box {
+        max-width: 160px;
+        max-height: 130px;
+    }
+
+    .ad-slot-4 {
+    top: 160px;
+    left: 30px;
+    background-image: url('assets/ad4.png');
+    }
+
+    .ad-slot-19 {
+    top: 160px;
+    left: 30px;
+    background-image: url('assets/ad19.png');
+    }
+
+    .ad-slot-7 {
+    bottom: 350px;
+    left: 30px;
+    background-image: url('assets/ad7.png');
+    }
+
+    .ad-slot-23 {
+    bottom: 350px;
+    left: 30px;
+    background-image: url('assets/ad23.png');
+    }
+
+    .ad-slot-9 {
+    bottom: 800px;
+    left: 300px;
+    height: 300px;
+    transform: rotate(6deg);
+    background-image: url('assets/ad9.png');
+    }
+
+    .ad-slot-27 {
+    bottom: 300px;
+    right: 500px;
+    background-image: url('assets/ad27.png');
+    }
+
+    .ad-slot-34 {
+    bottom: 300px;
+    right: 500px;
+    background-image: url('assets/ad34.png');
+    }
+
+    .ad-slot-45 {
+    bottom: 800px;
+    left: 300px;
+    height: 300px;
+    transform: rotate(6deg);
+    background-image: url('assets/ad45.png');
+    }
+
+    .ad-slot-40 {
+    top: 35px;
+    left: 500px;
+    width: 340px;
+    height: 340px;
+    transform: rotate(-6deg);
+    background-image: url('assets/ad40.png');
+    }
+
+    .ad-slot-37 {
+    top: 35px;
+    left: 500px;
+    width: 340px;
+    height: 340px;
+    transform: rotate(-6deg);
+    background-image: url('assets/ad37.png');
+    }  
+
+    .ad-slot-17 {
+    bottom: 900px;
+    right: 50px;
+    background-image: url('assets/ad17.png');
+    }
+
+}
