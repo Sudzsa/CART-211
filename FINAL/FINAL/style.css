@@ -47,6 +47,11 @@ body {
     display: block;
 }
 
+.home-logo img:hover {
+    transform: scale(1.04);
+    cursor: pointer;
+}
+
 /* yellow header */
 header {
     position: fixed;
@@ -70,11 +75,6 @@ header {
     display: none;
 }
 
-.logo img {
-    height: 75px;
-    display: block;
-}
-
 .header-nav {
     display: flex;
     gap: 16px;
@@ -89,6 +89,21 @@ header {
     text-decoration: none;
     border-radius: 4px;
 }
+
+/*heading*/
+.text-bg {
+    background-color: #eac00a;
+    padding: 12px 24px;
+    margin: 20px auto;
+    text-align: left;
+    width: 80%;
+    font-size: 1.5em;
+    color: #fbe7c2;
+    text-decoration: none;
+    box-sizing: border-box;
+    border-radius: 4px;
+}
+
 
 /*heading*/
 .hero-title h1 {
@@ -145,6 +160,7 @@ header {
 
 .menu-nav a:hover {
     transform: scale(1.04);
+    cursor: pointer;
 }
 
 /* quiz pages */
@@ -223,6 +239,7 @@ header {
 
 .option-box:hover {
     transform: scale(1.04);
+    cursor: pointer;
 }
 
 .option-box img {
@@ -790,15 +807,6 @@ header {
     background-image: url('assets/ad7.png');
 }
 
-.ad-slot-69 {
-    bottom: 720px;
-    left: 60px;
-    width: 260px;
-    height: 210px;
-    transform: rotate(10deg);
-    background-image: url('assets/ad45.png');
-}
-
 .ad-slot-70 {
     top: 470px;
     left: 90px;
@@ -998,9 +1006,36 @@ header {
     }  
 
     .ad-slot-17 {
-    bottom: 900px;
+    bottom: 700px;
     right: 50px;
     background-image: url('assets/ad17.png');
+    }
+
+    .ad-slot-61 {
+    top: -10px;
+    left: 18%;
+    width: 270px;
+    height: 130px;
+    transform: rotate(-14deg);
+    background-image: url('assets/ad17.png');
+    }
+
+    .ad-slot-51 {
+    top: -40px;
+    right: 40px;
+    width: 190px;
+    height: 290px;
+    transform: rotate(-15deg);
+    background-image: url('assets/ad19.png');
+    }
+
+    .ad-slot-53 {
+    top: 290px;
+    left: 310px;
+    width: 180px;
+    height: 180px;
+    transform: rotate(-8deg);
+    background-image: url('assets/ad8.png');
     }
 
 }
