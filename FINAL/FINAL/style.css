@@ -90,18 +90,22 @@ header {
     border-radius: 4px;
 }
 
-/*heading*/
+/*about text*/
 .text-bg {
     background-color: #eac00a;
     padding: 12px 24px;
     margin: 20px auto;
     text-align: left;
     width: 80%;
-    font-size: 1.5em;
     color: #fbe7c2;
-    text-decoration: none;
     box-sizing: border-box;
     border-radius: 4px;
+}
+
+.text-bg p {
+    font-size: 1.7em;
+    line-height: 1.5;
+    margin: 12px 0;
 }
 
 
